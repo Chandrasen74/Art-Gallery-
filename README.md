@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Art-Gallery-/  
 **Repository:** https://github.com/Chandrasen74/Art-Gallery-
 
+![Demo GIF of Art-Gallery-](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Art-Gallery-](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Art-Gallery-` is a HTML/CSS/JavaScript project.
